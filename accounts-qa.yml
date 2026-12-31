@@ -1,0 +1,11 @@
+build:
+  version: "1.0"
+
+accounts:
+  message: "Welcome to paysphere accounts related QA APIs "
+  contactDetails:
+    name: "Ray - QA Lead"
+    email: "ray@paysphere.com"
+  onCallSupport:
+    - (666) 265-3765
+    - (666) 734-8371
