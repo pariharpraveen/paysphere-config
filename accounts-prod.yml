@@ -1,0 +1,11 @@
+build:
+  version: "1.0"
+
+accounts:
+  message: "Hey, welcome to paysphere accounts related prod APIs"
+  contactDetails:
+    name: "Reine - Product Owner"
+    email: "reine@gmail.com"
+  onCallSupport:
+    - (453) 392-4829
+    - (236) 203-0384
